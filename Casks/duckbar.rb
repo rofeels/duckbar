@@ -1,6 +1,6 @@
 cask "duckbar" do
-  version "0.4.8"
-  sha256 "122370c061a2096fb69a99e4248a7a7324d9cf1a224c3c6dfe210a114f8561b5"
+  version "0.4.9"
+  sha256 "68bc8190d809711cc12fec9b6874c2566d78e56e112ebb12a64248bc367bd41d"
 
   url "https://github.com/rofeels/duckbar/releases/download/v#{version}/DuckBar-#{version}.zip"
   name "DuckBar"
