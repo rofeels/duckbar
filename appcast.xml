@@ -3,6 +3,21 @@
     <channel>
         <title>DuckBar</title>
         <item>
+            <title>0.4.8</title>
+            <pubDate>Sun, 27 Dec 2026 12:27:56 +0900</pubDate>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>0.4.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://rofeels.github.io/duckbar/DuckBar-0.4.8.zip" length="2987552" type="application/octet-stream" sparkle:edSignature="bH8vEY6jqVe/bXMqQfo/f35ulsn6kXVQCQBjht8ukOp8S7MJjxvu9GYxeY/XQiA02cxruFbnX2x0KgNnYdTIDQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://rofeels.github.io/duckbar/DuckBar13-12.delta" sparkle:deltaFrom="12" length="14130" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="hykNnNNTVbpA/n7joKo/KXuixobex5xkeBN6s1+WviJ6msZq5YyhxXaAJoi4Lz83q/c/Wr43s0PnOtI9PjhzAg=="/>
+                <enclosure url="https://rofeels.github.io/duckbar/DuckBar13-11.delta" sparkle:deltaFrom="11" length="338238" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="BX6zkqu9z9HjSM1kn9z24nJZBTBs4jeWwF/Z4jNa6/ja7OCXEBf6U2SElEXYGNIjglIaQNPYd6Ykw1Djpj7NBQ=="/>
+                <enclosure url="https://rofeels.github.io/duckbar/DuckBar13-10.delta" sparkle:deltaFrom="10" length="376994" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wCtnkOHkXo7BEX9UhAcdbTEgZj9jhptfuHghQgWlE1+3Ar3c2dUe+Mf9Vk+8frnwoqzQGV+MtVS7xYUtb+XgDg=="/>
+                <enclosure url="https://rofeels.github.io/duckbar/DuckBar13-9.delta" sparkle:deltaFrom="9" length="487590" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="rzSyKfMU4m+d+vCyZ0s3ndvlw+xhfHc/BEShipy3LbuBp46uXm6mfwz6K99+8mCaAbpCRJRwEaUc3+Fed9/dCg=="/>
+                <enclosure url="https://rofeels.github.io/duckbar/DuckBar13-8.delta" sparkle:deltaFrom="8" length="580738" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ox6Be6rDJdqAvDu+Hw421OaYFIgZeq6Qkz0hBBB5N1MgSJ+84yM7YPx1vDoML2ksTkkDpVJmNO/PVIO1aF9uDg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.4.7</title>
             <pubDate>Sat, 03 Oct 2026 18:06:33 +0900</pubDate>
             <sparkle:version>12</sparkle:version>
@@ -30,21 +45,6 @@
                 <enclosure url="https://rofeels.github.io/duckbar/DuckBar11-8.delta" sparkle:deltaFrom="8" length="523146" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="lK63Ko/AUoIj648a/DhcdXRiqyNV7+2V+oOmEyTPz+1kzIoJachMmxuQ6h1hb5q0Vllb3LJiRBgYdlYfcMESDg=="/>
                 <enclosure url="https://rofeels.github.io/duckbar/DuckBar11-7.delta" sparkle:deltaFrom="7" length="533654" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="dEceRaAXbxq3mO4tttxqMEVK/7mKjc7NqUt3cWnoNQXYzkjFudfQJBP1OU2qJvn4Vl6SzxBYiQaq6kBoscwqAA=="/>
                 <enclosure url="https://rofeels.github.io/duckbar/DuckBar11-6.delta" sparkle:deltaFrom="6" length="549674" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="z1jL+M5DK6c93Y/ODIU/N90mYJAU4FyQNUwXb5YKymMb+BihREnsf8XNHQzjE5J9dMAR7VM48tL/K5J66GJPAA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.4.5</title>
-            <pubDate>Tue, 14 Apr 2026 00:02:47 +0900</pubDate>
-            <sparkle:version>10</sparkle:version>
-            <sparkle:shortVersionString>0.4.5</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://rofeels.github.io/duckbar/DuckBar-0.4.5.zip" length="2943777" type="application/octet-stream" sparkle:edSignature="+bsfpxqaCGgiJEjCI8asI4AdgKe2ReX5KSBta1quDocc1NJnRWQ5rJM9ZLoywT0o9bFeObuDGH9AuZxDRRQdDg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://rofeels.github.io/duckbar/DuckBar10-9.delta" sparkle:deltaFrom="9" length="377034" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="EPCCFAa9bA7UmosPjEPPpNqXChMJYlPQwNGWKkyJS56dfuK0ZUNPRfLq4+NjNwCDvlOCsRarS/X04HdZz+VMAA=="/>
-                <enclosure url="https://rofeels.github.io/duckbar/DuckBar10-8.delta" sparkle:deltaFrom="8" length="497370" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="y1NYhGnETrDh8QPHj43+moraurNXfnoaPdVxZZ092cc2eOo14Vkkr1FMS9W5uZPsK4OCxu3QvImrPmNP1GlACw=="/>
-                <enclosure url="https://rofeels.github.io/duckbar/DuckBar10-7.delta" sparkle:deltaFrom="7" length="507910" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="bCANfEPuQ4y2y9V6UokOhWZhcNVpMvVTx9gS1DyF+L0Zv+dCFHFxzaNH/rX+JM++/1mgSSpuo/6Vka0VMHMpCQ=="/>
-                <enclosure url="https://rofeels.github.io/duckbar/DuckBar10-6.delta" sparkle:deltaFrom="6" length="528614" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qvMWRPuVFemGDaBNy3tSTZo2IMRqCf2xhMTqraxs1LdGnF5JixL2sfVF7Y8dskDWndzG9mT8ZW3/1OiPeDUCCA=="/>
-                <enclosure url="https://rofeels.github.io/duckbar/DuckBar10-5.delta" sparkle:deltaFrom="5" length="545294" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="tSjHW8Q/FpQrTQkEu784b8W2HLu2Dz5lkwGltMtA1B9o/Ci0sbvFe/86rwDBkhIfRN4GhVyGrFFTYiUB1f7jDg=="/>
             </sparkle:deltas>
         </item>
         <item>
