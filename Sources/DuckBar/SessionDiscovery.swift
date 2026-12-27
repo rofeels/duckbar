@@ -1084,10 +1084,14 @@ struct SessionDiscovery {
     }
 
     private func cwdToProjectHash(_ cwd: String) -> String {
-        cwd.map { c in
-            if c.isLetter || c.isNumber { return String(c) }
-            return "-"
-        }.joined()
+        // Claude Code의 `/[^a-zA-Z0-9]/g` → "-" 치환과 동일하게 UTF-16 코드 단위 기준으로 처리
+        String(cwd.utf16.map { unit -> Character in
+            let isAsciiAlnum = (0x30...0x39).contains(unit)
+                || (0x41...0x5A).contains(unit)
+                || (0x61...0x7A).contains(unit)
+            guard isAsciiAlnum, let scalar = UnicodeScalar(unit) else { return "-" }
+            return Character(scalar)
+        })
     }
 
     // MARK: - Private: Date Utils
