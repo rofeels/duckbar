@@ -1085,13 +1085,20 @@ struct SessionDiscovery {
 
     private func cwdToProjectHash(_ cwd: String) -> String {
         // Claude Code의 `/[^a-zA-Z0-9]/g` → "-" 치환과 동일하게 UTF-16 코드 단위 기준으로 처리
-        String(cwd.utf16.map { unit -> Character in
+        let sanitized = String(cwd.utf16.map { unit -> Character in
             let isAsciiAlnum = (0x30...0x39).contains(unit)
                 || (0x41...0x5A).contains(unit)
                 || (0x61...0x7A).contains(unit)
             guard isAsciiAlnum, let scalar = UnicodeScalar(unit) else { return "-" }
             return Character(scalar)
         })
+        // 200자 초과 시 Claude Code는 앞 200자 + "-" + abs(Java식 32비트 해시).toString(36)
+        let maxLength = 200
+        guard sanitized.count > maxLength else { return sanitized }
+        var hash: Int32 = 0
+        for unit in cwd.utf16 { hash = hash &* 31 &+ Int32(unit) }
+        let suffix = String(Int64(hash).magnitude, radix: 36)
+        return "\(sanitized.prefix(maxLength))-\(suffix)"
     }
 
     // MARK: - Private: Date Utils
